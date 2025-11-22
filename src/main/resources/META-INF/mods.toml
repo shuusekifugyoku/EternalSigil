@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GLWTPL"
+
+[[mods]]
+modId="eternalsigil"
+version="1.0.0"
+displayName="Eternal Sigil"
+authors="SuddenlyScream"
+description="Give item Unbreakable attribute in anvil"
